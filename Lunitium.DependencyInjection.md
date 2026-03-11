@@ -2,6 +2,16 @@
 A fluent and lightweight approach to managing service lifecycles without the usual ceremony. 
 
 ## Usage
+For use the result of code generation use the extension `AddAddLunitiumDependencies`
+
+
+```cs
+using Lunitium.DependencyInjection.Test.Services.Interfaces;
+using Microsoft.Extensions.DependencyInjection;
+
+var builder = new ServiceCollection();
+builder.AddLunitiumDependencies();
+```
 
 ### Scoped Lifetime (Default)
 
